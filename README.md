@@ -54,11 +54,6 @@ Ingeniero de software Full Stack. Desarrollo sistemas web, aplicaciones móviles
 ## Estadísticas de GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=josuenaun&show_icons=true&hide_border=false&bg_color=000000&title_color=FF0000&text_color=FFFFFF&icon_color=FF0000&border_color=FF0000">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josuenaun&layout=compact&bg_color=000000&title_color=FF0000&text_color=FFFFFF&border_color=FF0000">
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=josuenaun&background=000000&ring=FF0000&fire=FF0000&currStreakLabel=FF0000&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&stroke=FF0000&border=FF0000">
 </p>
 
