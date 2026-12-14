@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./banner.jpeg" alt="Ambition without action becomes anxiety" width="100%" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2500&pause=1200&color=E6EDF3&center=true&vCenter=true&width=500&height=40&lines=Full+Stack+Software+Engineer;josuenaun%40outlook.com" />
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2500&pause=1200&color=1F2328&center=true&vCenter=true&width=500&height=40&lines=Full+Stack+Software+Engineer;josuenaun%40outlook.com" />
