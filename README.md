@@ -1,43 +1,50 @@
-## Hola, soy Josué Naún Agurto García :wave:
+<div align="center">
 
-**Full Stack Software Engineer** enfocado en construir sistemas web, móviles y de escritorio con **Clean Architecture** y código escalable.
+## Josué Naún Agurto García :wave:
 
-<p>
-  <a href="https://www.linkedin.com/in/josu%C3%A9-na%C3%BAn-agurto-garc%C3%ADa-703759324/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+**Full Stack Software Engineer** · `.NET` · `C#` · `React` · `TypeScript`
 
----
+> Construyo sistemas web, móviles y de escritorio escalables con enfoque en **Clean Architecture** y buenas prácticas.
 
-### :computer: Sobre mí
+<br />
 
-- :zap: Desarrollo backend y core con **.NET, C# y Node.js**
-- :sparkles: Interfaces modernas con **React, Next.js, TypeScript y Tailwind CSS**
-- :cloud: Certificado en **Oracle Cloud Infrastructure (OCI)**
-- :bulb: Enfoque en **Clean Architecture**, APIs REST y bases de datos relacionales
+<a href="https://www.linkedin.com/in/josu%C3%A9-na%C3%BAn-agurto-garc%C3%ADa-703759324/" target="_blank">
+  <img src="https://img.shields.io/badge/Conectar_en_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+</div>
 
 ---
 
-### :wrench: Stack Tecnológico
+### :sparkles: Enfoque Técnico
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,ts,js,nodejs,react,nextjs,tailwind,postgres,mysql,docker,git&perline=12&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,ts,js,nodejs,react,nextjs,tailwind,postgres,mysql,docker,git&perline=12&theme=light" />
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,nodejs,react,nextjs,tailwind,postgres,mysql,docker,git&perline=12&theme=light" alt="Tech Stack" />
-  </picture>
-</p>
+| :zap: Especialidad | :bulb: Detalle |
+| :--- | :--- |
+| **Backend & Core** | Desarrollo de APIs REST y arquitectura limpia con **.NET, C# y Node.js** |
+| **Frontend** | Interfaces modernas y responsivas con **React, Next.js, TypeScript y Tailwind CSS** |
+| **Bases de Datos & Cloud** | Modelado en **PostgreSQL y MySQL**, contenedores con **Docker** y certificación **OCI** |
 
 ---
 
-### :bar_chart: Estadísticas & Actividad
+### :wrench: Tecnologías
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=josuenaun&hide_border=true&background=00000000&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=30363D" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=josuenaun&hide_border=true&background=00000000&ring=059669&fire=10B981&currStreakLabel=059669&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=E2E8F0" />
-    <img src="https://streak-stats.demolab.com?user=josuenaun&hide_border=true&background=00000000&ring=059669&fire=10B981&currStreakLabel=059669&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=E2E8F0" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,nodejs,ts,js,react,nextjs,tailwind,postgres,mysql,docker,git&perline=6&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,nodejs,ts,js,react,nextjs,tailwind,postgres,mysql,docker,git&perline=6&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,ts,js,react,nextjs,tailwind,postgres,mysql,docker,git&perline=6&theme=light" alt="Tech Stack" />
+  </picture>
+</div>
+
+---
+
+### :chart_with_upwards_trend: Actividad en GitHub
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=josuenaun&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=30363D" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=josuenaun&hide_border=true&background=00000000&ring=0284C7&fire=0284C7&currStreakLabel=0284C7&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=E2E8F0" />
+    <img src="https://streak-stats.demolab.com?user=josuenaun&hide_border=true&background=00000000&ring=0284C7&fire=0284C7&currStreakLabel=0284C7&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=E2E8F0" alt="GitHub Streak" />
   </picture>
 </div>
 
@@ -45,9 +52,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=josuenaun&bg_color=0d1117&color=94a3b8&line=10b981&point=34d399&area=true&area_color=10b981&hide_border=true&radius=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=josuenaun&bg_color=ffffff&color=475569&line=059669&point=10b981&area=true&area_color=10b981&hide_border=true&radius=8" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=josuenaun&bg_color=ffffff&color=475569&line=059669&point=10b981&area=true&area_color=10b981&hide_border=true&radius=8" width="100%" alt="Activity Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=josuenaun&bg_color=0d1117&color=94a3b8&line=38bdf8&point=e0f2fe&area=true&area_color=38bdf8&hide_border=true&radius=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=josuenaun&bg_color=ffffff&color=475569&line=0284c7&point=0369a1&area=true&area_color=38bdf8&hide_border=true&radius=8" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=josuenaun&bg_color=ffffff&color=475569&line=0284c7&point=0369a1&area=true&area_color=38bdf8&hide_border=true&radius=8" width="100%" alt="Activity Graph" />
   </picture>
 </div>
 
